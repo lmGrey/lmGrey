@@ -24,4 +24,4 @@ Hattiesburg, Mississippi. Currently contracting in IT support, earning a B.S. in
 ## Contact
 
 - Email: gregory.lamb00@gmail.com
-- LinkedIn: coming soon
+- LinkedIn: https://www.linkedin.com/in/gregory-lamb/
