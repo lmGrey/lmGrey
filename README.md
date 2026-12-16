@@ -7,7 +7,7 @@ Hattiesburg, Mississippi. Currently contracting in IT support, earning a B.S. in
 ## Projects
 
 - Argus Gate (in development) - deterministic safety gate for AI agents: checks proposed actions against allowlists, provenance, and hard-danger rules before execution.
-- [NewsBot](https://github.com/lmGrey/newsbot) - Discord bot that scores tech/security news with a local LLM and posts only what matters.
+- [NewsBot](https://github.com/lmGrey/newsbot) - Discord bot that scores tech/security news with a local LLM and posts interesting stories.
 - [KEV Tracker](https://github.com/lmGrey/kev-tracker) - command-line filter for the CISA Known Exploited Vulnerabilities catalog by vendor, product, recency, and ransomware use.
 
 ## Focus
