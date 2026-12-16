@@ -19,7 +19,7 @@ Hattiesburg, Mississippi. Currently contracting in IT support, earning a B.S. in
 ## Certifications
 
 - CompTIA Security+ (2026)
-- Active Secret clearance, TS/SCI in process
+- Active Secret clearance
 
 ## Contact
 
